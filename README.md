@@ -64,11 +64,11 @@
 
 <div align="center">
 
-### 🐍 Snake Memakan Kontribusi
+### 🚀 Galaga Menembak Kontribusi
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RALxPro0/RALxPro0/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RALxPro0/RALxPro0/output/github-snake.svg" />
-  <img alt="snake contribution graph" src="https://raw.githubusercontent.com/RALxPro0/RALxPro0/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RALxPro0/RALxPro0/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RALxPro0/RALxPro0/output/galaga-contribution-graph.svg" />
+  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/RALxPro0/RALxPro0/output/galaga-contribution-graph-dark.svg" width="100%" />
 </picture>
 
 ### 📈 Grafik Aktivitas

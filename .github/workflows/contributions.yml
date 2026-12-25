@@ -18,7 +18,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -30,20 +30,19 @@ jobs:
           ref: output
           path: prev
 
-      # 🐍 Snake animation (versi terang & gelap)
-      - name: Generate snake
-        uses: Platane/snk/svg-only@v3
+      # 🚀 Galaga animation (versi terang & gelap)
+      - name: Generate Galaga
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+          github_token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          games: 'galaga'
 
       # 📊 Kartu stats, bahasa, dan aktivitas
       # Pakai secret GH_PAT kalau ada (kontribusi privat ikut terhitung),
       # kalau tidak ada otomatis memakai GITHUB_TOKEN bawaan.
       - name: Generate stats cards
-        continue-on-error: true # kalau gagal, snake tetap dipublikasikan
+        continue-on-error: true # kalau gagal, galaga tetap dipublikasikan
         run: python3 .github/scripts/generate_cards.py
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
